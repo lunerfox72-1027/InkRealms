@@ -1,2 +1,2 @@
-# Rae-s-Page
-a page for an artist 
+# InkRealms
+a page for indie artist 
